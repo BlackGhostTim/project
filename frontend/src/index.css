@@ -1,0 +1,26 @@
+/* Basic clean styles and simple UI look */
+:root{
+  --bg:#f6f8fa;
+  --card:#ffffff;
+  --muted:#666;
+  --accent:#4f46e5;
+  --success:#16a34a;
+  --notdone: #ff000000;
+}
+*{box-sizing:border-box;font-family:Inter, ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial;}
+body{margin:0;background:var(--bg);color:#111;}
+.container{max-width:900px;margin:28px auto;padding:20px;}
+header{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px;}
+h1{margin:0;font-size:28px;color:var(--accent);}
+.card{background:var(--card);border-radius:8px;padding:12px;box-shadow:0 6px 18px rgba(16,24,40,0.06);margin-bottom:12px;}
+form input, form textarea{width:100%;padding:8px;border:1px solid #e5e7eb;border-radius:6px;margin-top:8px;}
+button{background:var(--accent);color:white;border:none;padding:8px 12px;border-radius:6px;cursor:pointer;}
+button.secondary{background:#e5e7eb;color:#111;}
+.task-meta{color:var(--muted);font-size:13px;}
+.task-done{color:var(--success);font-weight:600;}
+.task-not-done{color:var(--notdone);font-weight:600;}
+.small{font-size:13px;color:var(--muted);}
+.btn-row{display:flex;gap:8px;flex-wrap:wrap;}
+.controls{display:flex;gap:8px;align-items:center;flex-wrap:wrap;}
+.login-inline input{width:140px;margin-right:8px;padding:6px;}
+.pagination{display:flex;align-items:center;gap:8px;margin-top:12px;}
